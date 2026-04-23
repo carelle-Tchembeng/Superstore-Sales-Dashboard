@@ -108,6 +108,11 @@ Superstore_Dashboard.xlsx
 
 ---
 
+
+## 📊 Aperçu du dashboard de paiements internationaux
+
+![Dashboard Excel](assets/dashboard_preview.png)
+
 ## Auteur
 
 Projet réalisé dans le cadre d'une démarche d'analyse de données business avec Excel.
