@@ -111,3 +111,6 @@ Superstore_Dashboard.xlsx
 ## Auteur
 
 Projet réalisé dans le cadre d'une démarche d'analyse de données business avec Excel.
+
+## Source des données
+Dataset public Superstore — disponible sur [Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
