@@ -1,0 +1,55 @@
+# =============================
+# Fichiers temporaires Excel
+# =============================
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+*.xlk
+
+# =============================
+# Fichiers système Windows
+# =============================
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# =============================
+# macOS
+# =============================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =============================
+# Données brutes / sensibles
+# =============================
+data/raw/
+data/private/
+data/confidential/
+*.csv
+# Exception : garder le fichier Excel du dashboard
+!Superstore_Dashboard.xlsx
+
+# =============================
+# Exports temporaires
+# =============================
+output/
+exports/
+*.pdf
+temp/
+
+# =============================
+# Python (si scripts d'analyse)
+# =============================
+__pycache__/
+*.pyc
+.env
+venv/
+*.ipynb_checkpoints/
+
+# =============================
+# IDEs
+# =============================
+.vscode/
+.idea/
+*.swp
