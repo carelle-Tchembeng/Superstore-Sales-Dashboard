@@ -113,6 +113,9 @@ Superstore_Dashboard.xlsx
 
 ![Dashboard Excel](assets/dashboard_preview.png)
 
+🔗 **Version interactive du dashboard** :
+👉 https://docs.google.com/spreadsheets/d/1SybTofpH_uyK9Jwa4Z33Tbwg1V7Qw-Zh/edit?gid=900655446#gid=900655446
+
 ## Auteur
 
 Projet réalisé dans le cadre d'une démarche d'analyse de données business avec Excel.
